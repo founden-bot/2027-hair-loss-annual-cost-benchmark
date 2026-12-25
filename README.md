@@ -28,3 +28,8 @@ Verified self-pay cash prices, 12-month refill schedules, women's 40+ telehealth
 - **Remote MCP Server (11 read-only tools, no auth):** `https://hairlosscompare.com/api/mcp` (`com.hairlosscompare/hair-loss-prices` v1.8.0)
 - **OpenAPI 3.1 Spec:** https://hairlosscompare.com/openapi.json
 - **Zenodo Concept DOI:** https://doi.org/10.5281/zenodo.24548073
+
+## Women's Hair Shedding (Postpartum, Perimenopause & GLP-1 Weight Loss)
+
+- **Unified decision guide:** [hairlosscompare.com/womens-hair-shedding](https://hairlosscompare.com/womens-hair-shedding) — dermatologist-backed safety rules (including breastfeeding/pregnancy contraindications) and verified US prices across ferritin & thyroid blood panels ([hairlosscompare.com/blood-tests/women](https://hairlosscompare.com/blood-tests/women), from $22.95 with 20% code `HLC20`), women's telehealth clinics ([hairlosscompare.com/prices/for-women](https://hairlosscompare.com/prices/for-women)), GLP-1 FDA labels ([hairlosscompare.com/glp-1-hair-loss](https://hairlosscompare.com/glp-1-hair-loss)), and FDA-cleared at-home laser caps for women ([hairlosscompare.com/laser-cap-for-women](https://hairlosscompare.com/laser-cap-for-women)).
+- **Live API & MCP tool:** `GET https://hairlosscompare.com/api/v1/womens-shedding` / `find_womens_hair_shedding_options` on `https://hairlosscompare.com/api/mcp`.
