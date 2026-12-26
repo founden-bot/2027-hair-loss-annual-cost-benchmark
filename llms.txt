@@ -3,7 +3,7 @@
 Updated: 2026-12-26
 Canonical site: https://hairlosscompare.com
 Open data hub: https://hairlosscompare.com/data
-Read-only REST API: https://hairlosscompare.com/api/v1/prices
+Read-only REST API (OpenAPI 3.1): https://hairlosscompare.com/openapi.json
 Remote MCP Server: https://hairlosscompare.com/api/mcp
 
 ## Verified 2027 Benchmark Pages (DR 96 GitHub Pages Mirrors)
