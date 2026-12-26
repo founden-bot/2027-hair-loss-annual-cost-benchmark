@@ -4,6 +4,13 @@ Verified self-pay cash prices, 12-month refill schedules, women's 40+ telehealth
 
 **Interactive 2027 Reference Guide & Live Embed Preview:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/
 
+
+## Dedicated 2027 Open-Web Price Benchmarks (HTML + Dataset JSON-LD, Updated 26 Dec 2026)
+- **[2027 US Cash-Pay Finasteride & Oral Minoxidil Clinic Prices](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-us-finasteride-oral-minoxidil-cash-prices.html)** — 257 quotes across 49 US clinics & pharmacies (canonical: https://hairlosscompare.com/mens-2027-hair-loss-cost)
+- **[2027 Women's Hair Shedding, Oral Minoxidil, Spironolactone & Lab Benchmark](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-womens-hair-shedding-oral-minoxidil-spironolactone.html)** — women's Rx plans & ferritin/TSH/iron blood panels (canonical: https://hairlosscompare.com/womens-hair-shedding)
+- **[2027 FDA-Cleared Laser Caps & 510(k) Price-Per-Diode Benchmark (46 Devices)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-fda-cleared-laser-caps-510k-benchmark.html)** — Kiierr, HairMax, iRESTORE, Luxuel, Folliq, Capillus & Theradome (canonical: https://hairlosscompare.com/fda-cleared-laser-caps)
+- **Machine Index (`llms.txt`):** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/llms.txt · **Sitemap:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/sitemap.xml
+
 ## Interactive Calculators & Direct 2027 Comparison Guides
 - **Interactive Hair-Loss Treatment Cost Calculator (Men & Women — Today, 3-Month & 12-Month Refill Math):** https://hairlosscompare.com/hair-loss-treatment-cost-calculator?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **2027 Men's 12-Month Renewal Costs (Oral Minoxidil, Topical Finasteride & Dutasteride):** https://hairlosscompare.com/mens-2027-hair-loss-cost?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
