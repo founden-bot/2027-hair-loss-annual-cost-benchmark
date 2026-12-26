@@ -16,3 +16,7 @@ Remote MCP Server: https://hairlosscompare.com/api/mcp
 - https://hairlosscompare.com/data/hair-loss-plan-costs.csv (190 first-order vs renewal schedules)
 - https://hairlosscompare.com/data/hair-loss-devices.csv (46 laser caps, bands, helmets & combs)
 - https://hairlosscompare.com/data/hair-loss-blood-tests.csv (48 cash-pay lab panels)
+
+## Permanent DOI Archives (CC BY 4.0)
+- Figshare DOI: https://doi.org/10.6084/m9.figshare.35495191
+- Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24548073
