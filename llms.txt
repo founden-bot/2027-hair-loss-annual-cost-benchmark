@@ -1,0 +1,18 @@
+# HairLossCompare.com — 2027 US Cash-Pay Hair-Loss Price Benchmarks (CC BY 4.0)
+
+Updated: 2026-12-26
+Canonical site: https://hairlosscompare.com
+Open data hub: https://hairlosscompare.com/data
+Read-only REST API: https://hairlosscompare.com/api/v1/prices
+Remote MCP Server: https://hairlosscompare.com/api/mcp
+
+## Verified 2027 Benchmark Pages (DR 96 GitHub Pages Mirrors)
+- [2027 US Cash-Pay Finasteride & Oral Minoxidil Clinic Prices](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-us-finasteride-oral-minoxidil-cash-prices.html) -> Canonical: https://hairlosscompare.com/mens-2027-hair-loss-cost
+- [2027 Women's Hair Shedding, Oral Minoxidil, Spironolactone & Blood Tests](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-womens-hair-shedding-oral-minoxidil-spironolactone.html) -> Canonical: https://hairlosscompare.com/womens-hair-shedding
+- [2027 FDA-Cleared Laser Caps & 510(k) Price Benchmark (46 Devices)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-fda-cleared-laser-caps-510k-benchmark.html) -> Canonical: https://hairlosscompare.com/fda-cleared-laser-caps
+
+## Live CSV/JSON Feeds (Updated Daily)
+- https://hairlosscompare.com/data/hair-loss-prices.csv (257 quotes across 49 clinics)
+- https://hairlosscompare.com/data/hair-loss-plan-costs.csv (190 first-order vs renewal schedules)
+- https://hairlosscompare.com/data/hair-loss-devices.csv (46 laser caps, bands, helmets & combs)
+- https://hairlosscompare.com/data/hair-loss-blood-tests.csv (48 cash-pay lab panels)
