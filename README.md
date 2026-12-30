@@ -1,5 +1,30 @@
 > **Dec 30, 2026 — Jan 1–15 2027 HSA/FSA Reset, Bloodwork & Laser-Cap Benchmark:** Open the interactive [Jan 1–15 2027 HSA/FSA & Bloodwork Price Guide](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/2027-jan-hsa-fsa-bloodwork-guide.html) or download the [8-Page Buyer Workbook PDF](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/2027-jan-hsa-fsa-hair-loss-workbook.pdf). Live pages: [2027 HSA/FSA Eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_hsafsa) · [73 Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=readme&utm_campaign=jan2027_labs) · [48 Verified Promo Codes](https://hairlosscompare.com/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_deals).
 
+## Jan 1, 2027 US Cash-Pay Video & Visual Price Breakdowns
+
+Watch all four narrated 1080p price-breakdown explainers (with WebVTT captions) and download the 8-slide clickable PDF deck on our live hub:
+- **Interactive Video & Chart Hub:** [Jan 1, 2027 US Cash-Pay Hair-Loss & Bloodwork Video Price Breakdowns](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-visual-price-breakdowns.html)
+- **Permanent Zenodo Multimedia DOI:** [`10.5281/zenodo.25792599`](https://zenodo.org/records/25792599) (4 narrated MP4s + 4 PNG charts + 8-slide clickable PDF, CC BY 4.0)
+
+### 1. Hair-Loss Blood Test Cash Costs (Including Draw Fees)
+![2027 US Hair-Loss Blood Test Cash Costs](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-media/jan1-bloodwork-chart.png)
+- **Compare every single-network lab total & discount code:** [HairLossCompare Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_hair_bloodwork)
+
+### 2. Ro vs Hims vs Keeps: 2027 Cash-Pay & Refill Math (1 mg Finasteride)
+![2027 Ro vs Hims vs Keeps Cash-Pay Finasteride Costs](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-media/jan1-ro-hims-keeps-chart.png)
+- **Compare every clinic's first charge vs refill rate:** [Hims vs Keeps vs Ro (2027)](https://hairlosscompare.com/hims-vs-keeps?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_ro_hims_keeps) | [Ro Full Plan Prices](https://hairlosscompare.com/providers/ro?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_ro_hims_keeps)
+
+### 3. Women's Hair Shedding: Root-Cause Ferritin/Thyroid Labs & Cash-Pay Clinics
+![2027 Women's Hair Shedding Bloodwork Costs](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-media/jan1-womens-shedding-chart.png)
+- **Compare women's shedding labs & telehealth clinics:** [Women's Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests/women?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_womens_shedding) | [Women's Online Hair-Loss Prices](https://hairlosscompare.com/prices/for-women?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_womens_shedding)
+
+### 4. 2027 HSA/FSA FDA-Cleared 272- & 302-Diode Laser Caps ($849 to $1,999)
+![2027 FDA-Cleared 272-Diode Laser Caps Price Gap](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-media/jan1-laser-caps-chart.png)
+- **Compare all 46 FDA 510(k)-cleared laser caps:** [FDA-Cleared Laser Cap Comparison](https://hairlosscompare.com/laser-cap-comparison?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_fda_laser_caps)
+
+---
+
+
 # 2027 US & UK Hair-Loss Treatment Annual Cost Benchmark (HairLossCompare.com)
 
 Verified self-pay cash prices, 12-month refill schedules, women's 40+ telehealth plans, FDA 510(k) laser caps, diagnostic blood panels, and GPhC-regulated UK clinics, read directly on each provider's own pages by **[HairLossCompare.com](https://hairlosscompare.com/?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk)** (updated 26 Dec 2026, CC BY 4.0).
