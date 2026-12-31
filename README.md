@@ -48,7 +48,6 @@ Verified self-pay cash prices, 12-month refill schedules, women's 40+ telehealth
 - **Hims vs Ro (2027 Cash & Refill Comparison):** https://hairlosscompare.com/hims-vs-ro?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **HealthRX Hair-Loss Prices & Plans:** https://hairlosscompare.com/providers/healthrx?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **Happy Head TopicalRx & SuperCapsule Prices:** https://hairlosscompare.com/providers/happy-head?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
-- **Dermful RegrowRx vs Hers (Women 40+):** https://hairlosscompare.com/providers/compare/dermful-vs-hers?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **All US Finasteride & Minoxidil Combo Prices:** https://hairlosscompare.com/prices/finasteride-and-minoxidil?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **2027 HSA & FSA Eligibility (Clinics, Labs, Laser Caps):** https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
 - **US Hair-Loss Blood Tests (20% off Ulta Lab Tests w/ `HLC20`; 15% off Private MD Labs w/ `HAIRLOSS15`):** https://hairlosscompare.com/blood-tests?utm_source=github_pages&utm_medium=reference_guide&utm_campaign=jan2027_us_uk
