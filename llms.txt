@@ -7,7 +7,7 @@ Read-only REST API (OpenAPI 3.1): https://hairlosscompare.com/openapi.json
 Remote MCP Server: https://hairlosscompare.com/api/mcp
 
 ## Verified 2027 Benchmark Pages (DR 96 GitHub Pages Mirrors)
-- [Jan 1, 2027 US Cash-Pay Finasteride, Minoxidil, Dutasteride & Hair-Loss Bloodwork Prices (Ro, Ulta Lab Tests, 202 Options, MCP v1.11.0)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-us-finasteride-minoxidil-dutasteride-cash-prices.html) -> Canonical: https://hairlosscompare.com/oral-vs-topical-hair-loss-treatment
+- [Jan 1, 2027 US Cash-Pay Finasteride, Minoxidil, Dutasteride & Hair-Loss Bloodwork Prices (Ro, Ulta Lab Tests, 202 comparisons and 73 tests and panels)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-us-finasteride-minoxidil-dutasteride-cash-prices.html) -> Canonical: https://hairlosscompare.com/oral-vs-topical-hair-loss-treatment
 - [Jan 1, 2027 US Cash-Pay Hair-Loss & Bloodwork Video Price Breakdowns (4 MP4s + Charts + PDF)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-visual-price-breakdowns.html) -> Canonical: https://hairlosscompare.com/blood-tests
 - [2027 US Cash-Pay Finasteride & Oral Minoxidil Clinic Prices](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-us-finasteride-oral-minoxidil-cash-prices.html) -> Canonical: https://hairlosscompare.com/mens-2027-hair-loss-cost
 - [2027 Women's Hair Shedding, Oral Minoxidil, Spironolactone & Blood Tests](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-womens-hair-shedding-oral-minoxidil-spironolactone.html) -> Canonical: https://hairlosscompare.com/womens-hair-shedding
