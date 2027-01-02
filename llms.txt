@@ -22,3 +22,5 @@ Remote MCP Server: https://hairlosscompare.com/api/mcp
 ## Permanent DOI Archives (CC BY 4.0)
 - Figshare DOI: https://doi.org/10.6084/m9.figshare.35495191
 - Zenodo Concept DOI: https://doi.org/10.5281/zenodo.24548073
+- [2027 FDA-Cleared Laser Cap Cost-Per-Diode, Return-Fee & HSA/FSA Calculator (45 Devices)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan2-2027-laser-cap-hsa-fsa-diode-calculator.html): Verified Jan 2, 2027 $/laser diode ($2.57–$12.44), 0%–25% restocking-fee audit, US/UK/Canada comparison, and HSA/FSA net cost.
+- [2027 FDA Laser Cap Diode & Return-Fee CSV](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/2027-fda-laser-caps-diode-and-return-fee-audit.csv): Machine-readable CC BY 4.0 dataset of 45 verified devices.
